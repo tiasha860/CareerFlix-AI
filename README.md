@@ -1,4 +1,3 @@
-# CareerFlix-AI
 
 # CareerFlix-AI 🚀
 
